@@ -1,0 +1,4 @@
+.venv
+.plot_colors.ipynb
+/.ipynb_checkpoints
+__pycache__
